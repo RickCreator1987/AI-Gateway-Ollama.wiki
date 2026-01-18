@@ -29,13 +29,13 @@ This provider gives teams a reliable, compliant option when cloud‑based models
 
 ---
 
-## 🧱 How It Fits Into the GitDigital Architecture
+## 🧱 How It Fits Into the RickCreator1987 Architecture
 
 The Ollama Assistant is one of several interchangeable providers inside the GitDigital AI Gateway.
 
 `
 ┌──────────────────────────────┐
-│      GitDigital AI Router    │
+│      RickCreator1987 AI Router    │
 │  (unified routing + logging) │
 └───────────────┬──────────────┘
                 │
@@ -48,7 +48,7 @@ The Ollama Assistant is one of several interchangeable providers inside the GitD
 
 The Ollama provider:
 - Registers itself with the unified provider registry  
-- Implements GitDigital’s standardized request/response schema  
+- Implements RickCreator1987 standardized request/response schema  
 - Supports streaming and non‑streaming modes  
 - Integrates with your audit logging layer  
 - Follows your error‑visible, modular troubleshooting workflow  
@@ -85,7 +85,7 @@ Works seamlessly with:
 
 ## 📦 What’s Included in This Fork
 
-This GitDigital fork includes enhancements beyond the upstream project:
+This RickCreator1987 fork includes enhancements beyond the upstream project:
 
 - RickCreator1987‑style provider registration  
 - Unified error handling  
